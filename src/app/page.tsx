@@ -3,6 +3,7 @@ import Navbar from "@/components/home/Navbar";
 import Hero from "@/components/home/Hero";
 import HowItWorks from "@/components/home/HowItWorks";
 import Services from "@/components/home/Services";
+import Capabilities from "@/components/home/Capabilities";
 import PhoneDemo from "@/components/PhoneDemo";
 import Industries from "@/components/home/Industries";
 import Testimonials from "@/components/home/Testimonials";
@@ -22,6 +23,8 @@ export default function Home() {
         <HowItWorks />
 
         <Services />
+
+        <Capabilities />
 
         <PhoneDemo />
 
